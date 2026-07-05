@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "regimeflow-bibm-minimal"
+version = "0.1.0"
+description = "Minimal public code slice for RegimeFlow BIBM MIL experiments."
+requires-python = ">=3.10"
+dependencies = [
+  "h5py",
+  "numpy",
+  "pandas",
+  "scikit-learn",
+  "torch",
+  "tqdm",
+]
+
+[tool.setuptools.packages.find]
+include = ["regimeflow_bibm*"]
